@@ -1,0 +1,17 @@
+2025-11-30 19:30:53 | Client1 Connected From 127.0.0.1:55801 
+ 
+2025-11-30 19:31:11 | Client1 → UPPER:mohamed 
+2025-11-30 19:31:11 | Sent to Client1 → MOHAMED 
+2025-11-30 19:31:19 | Client1 → LOWER:MOHAMED 
+2025-11-30 19:31:19 | Sent to Client1 → mohamed 
+2025-11-30 19:31:36 | Client1 DisConnected Unexpectedly 
+ 
+2025-11-30 19:31:40 | Client2 Connected From 127.0.0.1:55809 
+ 
+2025-11-30 19:31:50 | Client2 → LOWER:HAITHAM 
+2025-11-30 19:31:50 | Sent to Client2 → haitham 
+
+2025-11-30 19:43:13 | Client2 → UPPER:mohamed 
+2025-11-30 19:43:13 | Sent to Client2 → MOHAMED 
+2025-11-30 19:49:50 | Client2 → UPPER:Mo 
+2025-11-30 19:49:50 | Sent to Client2 → MO 

@@ -1,0 +1,10 @@
+# SocketCommander - Python Dependencies
+# No external packages required - uses only Python standard library!
+
+# Python Version: >= 3.6
+
+# Standard Library Modules Used:
+# - socket      : TCP/IP networking
+# - threading   : Concurrent client handling
+# - datetime    : Timestamp logging
+# - os          : File operations (implicit)
